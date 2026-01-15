@@ -1,0 +1,6 @@
+
+{
+  "name": "Smart Classroom Toolkit",
+  "description": "A comprehensive suite of tools for teachers, including a QR code generator, random student picker, countdown timer, and interactive dice.",
+  "requestFramePermissions": []
+}
